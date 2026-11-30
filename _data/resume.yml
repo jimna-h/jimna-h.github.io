@@ -39,7 +39,7 @@ skills:
   - group: Programming
     items: [Python, SQL, R, VBA, HTML, CSS, JavaScript]
   - group: Tools & Platforms
-    items: [Excel, n8n, Zapier, Git, GitHub, Tableau, Unity, Typst, Postman API]
+    items: [Excel, n8n, Zapier, REST APIs, Webhooks, JSON, Postman, Git, GitHub, Tableau, Unity, Typst]
   - group: Professional
     items: [Workflow Automation, Business Process Improvement, Data Modeling, SOP Documentation]
 
@@ -77,7 +77,8 @@ experience:
     org: "Empowered Cooks — Remote"
     full_only: false
     bullets:
-      - "Built automated n8n workflows integrating Shopify, Customer.io, and Membership.io, leveraging Postman API"
+      - "Built n8n workflows integrating Shopify, Customer.io, and Membership.io, triggered by purchases and subscription starts or cancellations"
+      - "Used Postman to inspect and troubleshoot API requests supporting integrations between business platforms"
       - "Diagnosed, debugged, and rebuilt a failing business-critical automated workflow that had stalled under legacy development"
       - "Audited and optimized outdated Zapier automations to resolve bugs and keep the data pipeline running"
 
