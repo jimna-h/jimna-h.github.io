@@ -9,37 +9,36 @@
 #               out the line to show a text-only card. A ~16:10 crop looks best.
 # Order here = order on the page.
 
-- name: Barcode Scanning for Records Intake/Movement
-  meta: "Process Improvement · Records Management"
+- name: Barcode Scanning for Records Intake and Movement
+  meta: "Process Improvement · Records Management · Excel"
   description: >-
-    Physical records tracking at BYU relied on manual lookups prone to
-    transcription errors — a meaningful risk at a scale of 10,000+ record
-    boxes, with hundreds moving each week. Introduced a barcode scanning
-    tool and built the Excel-based data-formatting pipeline to feed scanned
-    entries directly into the existing records system, cutting transcription
-    errors at intake and movement to near zero.
+    Replaced manual lookups in BYU's physical records tracking process with a
+    barcode-scanning workflow and an Excel data-formatting pipeline that fed
+    scanned entries into the existing records system. At a scale of 10,000+
+    boxes and hundreds of weekly moves, the change brought transcription
+    errors during intake and movement to near zero.
   note: "Built for BYU Office of IT — code is internal and can't be shared publicly."
 
 - name: Do Highly Rated Books Make Highly Rated Movies?
-  meta: "Course project · Wikidata · TMDB API · Hardcover API · Data analysis"
+  meta: "Python · Wikidata · TMDb API · Hardcover API · Open Library · Quarto · Streamlit"
   description: >-
-    In-progress analysis exploring how ratings for books relate to ratings for
-    their film adaptations. Combining book and film data from Wikidata, TMDB,
-    and Hardcover, with a focus on matching works across sources and comparing
-    their ratings.
-  note: "In progress — class project. Findings and methods will be added as the analysis develops."
+    Built with a team for STAT 386, this project combines Wikidata adaptation
+    pairs with book ratings from Hardcover and Open Library and film ratings
+    from TMDb. I contributed mostly to data collection and cleaning, exploratory analysis, the Streamlit app, and the Python package documentation. In 3,161 matched rating pairs, book and film ratings showed a weak positive association (Pearson r = 0.191); the report discusses matching uncertainty, sample selection, and why the result is not causal.
+  url: https://jimna-h.github.io/stat_386_book_vs_movie_ratings/
+  source: https://github.com/jimna-h/stat_386_book_vs_movie_ratings
+  note: "Includes a technical report, interactive ratings explorer, cross-validated predictor, and nearest-adaptation finder."
+
+- name: Automation for a Peruvian Construction Company
+  meta: "VBA · Microsoft Access"
+  description: >-
+    Worked with a team on an IS 520 project for a construction company in Peru, replacing error-prone spreadsheet-based manual work with a VBA and Microsoft Access solution. The system automates risk assessments and document generation, including invoices, saving the company about two hours per week.
+  note: "Class project; code is internal and can't be shared publicly."
 
 - name: Sylvan Library — EDH Game and Stats Tracker
   meta: "React · Flask · Postgres · PWA"
   description: >-
-    A mobile-first life and stats tracker my playgroup uses for 4-player
-    Commander games. It handles life totals, commander damage per opponent,
-    turn tracking, and grid or cross-table seating. The app installs to the
-    home screen and works fully offline: finished games queue on the device
-    and sync to a Flask and Postgres backend when the connection returns.
-    Built-in stats pages turn the game history into leaderboards, awards, and
-    per-player and per-deck breakdowns. Feel free to explore and play a game.
-    Saving to the shared stats requires the group's passcode.
+    A mobile-first life and stats tracker used by a Commander playgroup. It tracks life totals, commander damage, turns, and seating; works offline; and syncs completed games to a Flask and Postgres backend when a connection returns. Stats pages turn game history into leaderboards, awards, and player and deck breakdowns.
   url: https://edh-tracker-seven.vercel.app/
   source: https://github.com/jimna-h/edh-tracker
   image: assets/img/edh-tracker.jpg
@@ -47,20 +46,15 @@
 - name: Records Data-Matching Automation
   meta: "VBA · Excel · Automation"
   description: >-
-    Built a script that cut down a manual review process
-    that previously required checking each report by hand.
-    The previous process would generally take a full week
-    of work, and now takes only 20 minutes at most.
+    Automated a monthly cross-reference of HR job-change reports against more than 300 active campus records liaisons. The script flagged records for updates and reduced the amount of manual review from three hours to 20 minutes.
   note: "Built for BYU Office of IT — code is internal and can't be shared publicly."
  
 - name: tweave
   meta: "R package · cross-platform CLI · Typst"
   description: >-
-    An R package and command-line tool that weaves live R code into Typst
-    documents and compiles them straight to PDF — Sweave's idea, rebuilt for
-    Typst. One-command install, a tested knitr hook layer, and a companion
-    Typst template for statistics homework with auto-numbered questions and
-    a few personal preference stats math shorthands.
+    An R package and command-line tool that runs embedded R code in
+    Typst documents and compiles them to PDF. Includes a tested knitr hook
+    layer, one-command installation, and a companion Typst template.
   url: https://github.com/jimna-h/tweave
   source: https://github.com/jimna-h/tweave
  
@@ -76,10 +70,9 @@
 - name: Manufactor
   meta: "Rules-engine modeling · offline-first PWA"
   description: >-
-    An installable, offline-capable token counter for artifact-token-heavy Magic:
-    The Gathering decks. Models the game's stacking replacement effects as an ordered
-    pipeline: additive token increasers, sequential Academy Manufactor passes, then
-    multiplicative token increasers, with per-deck profiles that persist between games.
+    An installable, offline-capable token counter for Magic: The
+    Gathering. It models replacement effects as an ordered pipeline and saves
+    per-deck profiles between games.
   url: https://jimna-h.github.io/manufactor/
   source: https://github.com/jimna-h/manufactor
   image: assets/img/manufactor.jpg
@@ -87,11 +80,10 @@
 - name: EDHREC Hipster Quotient
   meta: "Live data extraction · vanilla JS"
   description: >-
-    Scores how mainstream your Commander decks are by extracting each
-    commander's popularity rank live from EDHREC's page payloads (there's no official
-    API) with slug normalization for accented and double-faced card names,
-    request throttling and caching, and an outlier-robust score built on a
-    weighted median. Scryfall-powered autocomplete included.
+    Scores how mainstream a Commander deck is by extracting commander
+    popularity ranks from EDHREC page data. Includes card-name normalization,
+    request throttling and caching, a weighted-median score, and Scryfall
+    autocomplete.
   url: https://jimna-h.github.io/edhrec-hipster-quotient/
   source: https://github.com/jimna-h/edhrec-hipster-quotient
   image: assets/img/edhrec-hipster.jpg
@@ -100,7 +92,7 @@
   meta: "Minecraft · resource pack · data pack"
   description: >-
     A resource-and-data-pack pair that replaces every Minecraft helmet with an
-    Irish duckbill cap when renamed to "duckbill". Some projects are purely for fun.
+    Irish duckbill cap when renamed to "duckbill".
   url: https://github.com/jimna-h/duckbill_cap_helmets
   source: https://github.com/jimna-h/duckbill_cap_helmets
   image: assets/img/duckbill-cap.png

@@ -1,12 +1,3 @@
-# Your résumé content. Edit here to update the Resume page AND both PDFs
-# (resume.typ reads this same file — see .github/workflows/render-resume.yml).
-# For experience entries, set  full_only: true  to hide a role in the
-# default one-page view (it only shows under "Full history").
-#
-# NOTE: bullets are plain strings rendered as escaped text on the website,
-# so avoid markdown/formatting syntax here — it will show up literally
-# both on the page and in the PDFs.
-
 contact:
   name: "James Bruce"
   phone: "(208) 371-2926"
@@ -23,7 +14,7 @@ education:
     bullets:
       - "Minors in Information Systems & Computer Science"
       - "Winner, BYU Statistics Underclassmen Team Case Study Competition (2024)"
-      - "Member: Statistics Club Association, Data Science Association, AI in Business Society, C.S. Lewis Society"
+      # - "Member: Statistics Club Association, Data Science Association, AI in Business Society, C.S. Lewis Society"
 
 # Relevant coursework — shows as a compact tag row under Education, in the
 # "Full history" view only (the one-page view matches the one-page PDF). Guidance: pick the 8-12 courses that map to
@@ -36,12 +27,14 @@ education:
 #   - Machine Learning
 
 skills:
-  - group: Programming
-    items: [Python, SQL, R, VBA, HTML, CSS, JavaScript]
-  - group: Tools & Platforms
-    items: [Excel, n8n, Zapier, REST APIs, Webhooks, JSON, Postman, Git, GitHub, Tableau, Unity, Typst]
-  - group: Professional
-    items: [Workflow Automation, Business Process Improvement, Data Modeling, SOP Documentation]
+  - group: "Programming & Data"
+    items: [Python, SQL, R, VBA, JavaScript, HTML, CSS]
+  - group: "Automation & Integrations"
+    items: [n8n, Zapier, REST APIs, Webhooks, JSON, Postman]
+  - group: "Tools & Platforms"
+    items: [Excel, Microsoft Access, Quarto, Git, GitHub, Tableau, Unity, Typst]
+  - group: "Process & Analysis"
+    items: [Business Process Improvement, Data Modeling, SOP Documentation, Statistical Analysis]
 
 experience:
   - title: "Research Assistant — Dr. James Gaskin"
@@ -49,25 +42,25 @@ experience:
     org: "Brigham Young University Marriott School of Business — Provo, UT"
     full_only: false
     bullets:
-      - "Leading end-to-end development of an augmented reality space application built in Unity"
-      - "Evaluated and benchmarked alternative AR tools to standardize the development pipeline on Unity"
-      - "Collaborate on cross-project reviews to optimize a faculty-developed statistical platform"
+      - "Lead end-to-end development of a Unity augmented reality application for exploring global landmarks"
+      - "Benchmarked AR tools to standardize the development pipeline on Unity"
+      - "Contribute to reviews of SEMwise, a faculty-developed statistical platform"
 
   - title: "Teaching Assistant — Introduction to Information Systems"
     date: "Jan 2026 – Present"
     org: "Brigham Young University Marriott School of Business — Provo, UT"
     full_only: false
     bullets:
-      - "Provide technical mentorship and debugging support in SQL, VBA, HTML/CSS, and statistics"
-      - "Facilitate hands-on labs covering ERDs, flow charts, Tableau, and Excel Solver"
-      - "Collaborate with faculty to audit, review, and refine course curriculum and materials"
-      - "Design and deliver exam-review presentations that break down complex topics"
+      - "Provide technical mentorship and debugging support during hands-on course labs"
+      - "Collaborate with faculty to review course materials and deliver exam-review presentations"
+      - "Independently created a 33-slide course review guide, covering ERDs, SQL, flowcharts, VBA, statistics, Tableau, Solver, HTML, and CSS"
 
   - title: "Community Aid"
     date: "Aug 2025 – Present"
     org: "Brigham Young University Student Family Housing — Provo, UT"
     full_only: true
     bullets:
+      - " Working to automate several administrative tasks, primarily with VBA"
       - "Provide operational support and policy compliance for two multi-family housing complexes"
       - "Act as an on-call responder for immediate resident needs, maintenance, and emergencies"
       - "Coordinate resource distribution and logistics for neighborhood events and initiatives"
@@ -78,9 +71,8 @@ experience:
     full_only: false
     bullets:
       - "Built n8n workflows integrating Shopify, Customer.io, and Membership.io, triggered by purchases and subscription starts or cancellations"
-      - "Used Postman to inspect and troubleshoot API requests supporting integrations between business platforms"
-      - "Diagnosed, debugged, and rebuilt a failing business-critical automated workflow that had stalled under legacy development"
-      - "Audited and optimized outdated Zapier automations to resolve bugs and keep the data pipeline running"
+      - "Used Postman to inspect and troubleshoot API requests"
+      - "Rebuilt a failing business-critical workflow and repaired outdated Zapier automations"
 
   - title: "Records & Information Management Assistant"
     date: "Jul 2024 – Jan 2026"
@@ -94,11 +86,10 @@ experience:
       # - "Authored SOPs and knowledge-base documentation to standardize record-handling processes"
       # - "Ran regular statistical analyses on records activity to forecast infrastructure needs"
       # - "Designed and delivered training materials for full-time inter-departmental staff"
-      - "Developed an Excel VBA macro that automated a quarterly data-gathering and formatting process, cutting a week of manual work down to ~20 minutes"
-      - "Engineered a barcode-scanning data pipeline integrated with existing records systems, eliminating manual tracking errors across over 10,000 records"
-      - "Programmed a data-matching script cross-referencing monthly HR job-change reports against 300+ active liaisons, automating update flags and reducing manual review time"
-      - "Authored SOPs and knowledge-base documentation that standardized record-handling processes, cutting onboarding and training time for liaisons and staff"
-      - "Provided technical support to a network of 300+ campus record liaisons, serving as first point of contact for records-system troubleshooting"
+      - "Automated quarterly data gathering and formatting with Excel VBA, reducing a week of manual work to about 20 minutes"
+      - "Integrated barcode scans with the records system, bringing transcription errors during intake and movement of 10,000+ boxes to near zero"
+      - "Automated monthly HR-to-liaison matching across 300+ active liaisons to flag records for updates and reduce manual review"
+      - "Documented standardized records procedures and provided system troubleshooting for the records department and campus liaisons"
 
 
 
